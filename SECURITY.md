@@ -46,4 +46,10 @@ We are committed to promptly addressing security vulnerabilities. Once a vulnera
 
 ## Supported Versions
 
-We actively maintain and provide security updates for the latest major version of our software. Users are encouraged to upgrade to the latest version to benefit from the most recent security fixes and improvements.
+We support the Python and Django versions in their upstream mainline support windows. We do not support versions that receive only extended security support.
+
+We test new feature releases only on these mainline versions. We backport security fixes to older release lines. As a result, users who cannot upgrade Python or Django can still receive security fixes.
+
+We ship changes to the supported Python or Django versions in a minor release. Patch releases keep the same Python and Django support range. They can contain bug fixes.
+
+The package metadata always includes the dependency constraints, so package managers can resolve a compatible version.
