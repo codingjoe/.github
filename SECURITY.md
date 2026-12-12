@@ -34,7 +34,7 @@ Since open-source software is maintained by a community of volunteers, please al
 
 The maintainers and contributors will not pursue legal action against researchers who act in good faith and comply with this Policy. Unauthorized access to personal data, intellectual property theft, or malicious exploitation is strictly prohibited.
 
-This safe harbor does not cover unsupervised AI use. Automated AI scans, probes or exploitation attempts without human oversight are prohibited.
+This safe harbor does not cover unsupervised AI use. Automated AI scans, probes or exploitation attempts are prohibited.
 
 ## Bug Bounty & Attribution
 
