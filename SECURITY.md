@@ -34,11 +34,19 @@ Since open-source software is maintained by a community of volunteers, please al
 
 The maintainers and contributors will not pursue legal action against researchers who act in good faith and comply with this Policy. Unauthorized access to personal data, intellectual property theft, or malicious exploitation is strictly prohibited.
 
+This safe harbor does not cover unsupervised AI use. Automated AI scans, probes or exploitation attempts without human oversight are prohibited.
+
 ## Bug Bounty & Attribution
 
 At this time, we do not offer a bug bounty program. However, we appreciate and recognize the efforts of security researchers who responsibly disclose vulnerabilities to us.
 
 If you would like to be acknowledged for your contribution, please let us know when you report the vulnerability. We will include your name in our list of security researchers who have helped improve the security of our project, unless you prefer to remain anonymous.
+
+## Generative AI
+
+Do not use generative AI to write your report. We want your own analysis in your own words. You may use AI to validate a finding or to build a proof of concept. You must vet all AI assisted work yourself before you submit it.
+
+Every submission must be humanly vetted. If we see signs of AI generated text in the report itself, we do not credit you. We judge the writing, the evidence and the reproduction steps.
 
 ## Security Updates
 
