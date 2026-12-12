@@ -46,7 +46,7 @@ If you would like to be acknowledged for your contribution, please let us know w
 
 Do not use generative AI to write your report. We want your own analysis in your own words. You may use AI to validate a finding or to build a proof of concept. You must vet any AI assisted work yourself before you submit it.
 
-Every submission must be humanly vetted. If we see signs of AI generated text in the report itself, we do not credit you. We judge the writing, the evidence and the reproduction steps.
+If we see signs of AI generated text in the report itself, we do not credit you. We judge the writing, the evidence and the reproduction steps.
 
 ## Security Updates
 
