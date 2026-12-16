@@ -54,10 +54,12 @@ We are committed to promptly addressing security vulnerabilities. Once a vulnera
 
 ## Supported Versions
 
-We support the Python and Django versions in their upstream mainline support windows. We do not support versions that receive only extended security support.
+We support dependencies in their upstream mainline support windows. We do not support versions that receive only extended security support. This applies mostly to Python, Node, and Django.
 
-We test new feature releases only on these mainline versions. We backport security fixes to older release lines. As a result, users who cannot upgrade Python or Django can still receive security fixes.
+We test new feature releases only on mainline versions. We backport security fixes to all release lines with dependencies in the extended security window. As a result, users on older release lines can still receive security fixes.
 
-We ship changes to the supported Python or Django versions in a minor release. Patch releases keep the same Python and Django support range. They can contain bug fixes.
+We ship changes to supported dependency versions in a minor release. Patch releases keep the same dependency support range. They can contain bug fixes and security patches.
+
+If a dependency has no release or maintenance schedule, we support only the latest major release. When we deprecate a dependency version, we ship a minor release.
 
 The package metadata always includes the dependency constraints, so package managers can resolve a compatible version.
