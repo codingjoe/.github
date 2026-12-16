@@ -3,7 +3,8 @@
 ## Security contact information
 
 To report a security vulnerability, please use ether
-* an email to [security@codingjoe.dev](mailto:security@codingjoe.dev?subject=security+disclosure) (preferably encrypted),
+
+- an email to [security@codingjoe.dev](mailto:security@codingjoe.dev?subject=security+disclosure) (preferably encrypted),
   ```
   -----BEGIN PGP PUBLIC KEY BLOCK-----
 
@@ -23,8 +24,8 @@ To report a security vulnerability, please use ether
   =7iiC
   -----END PGP PUBLIC KEY BLOCK-----
   ```
-* [contact me via Signal](https://signal.me/#eu/Jjz57AkYRM1n1BRSH4jqMSIgSJS3Cy7kkINAXCbB2GX-EjfW_x9Iz4_bo4ivaxc5),
-* or use the [Tidelift security contact](https://tidelift.com/security).
+- [contact me via Signal](https://signal.me/#eu/Jjz57AkYRM1n1BRSH4jqMSIgSJS3Cy7kkINAXCbB2GX-EjfW_x9Iz4_bo4ivaxc5),
+- or use the [Tidelift security contact](https://tidelift.com/security).
 
 ## Disclosure
 
