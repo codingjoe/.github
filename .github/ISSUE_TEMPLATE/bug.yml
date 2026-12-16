@@ -7,13 +7,11 @@ labels:
 assignees:
   - codingjoe
 body:
-
   - type: markdown
     attributes:
       value: |
         Thank you for taking the time to report a bug.
         Please fill in as much of the template below as you're able.
-
   - type: textarea
     id: bug-description
     attributes:
@@ -22,7 +20,6 @@ body:
       placeholder: I found a bug
     validations:
       required: true
-
   - type: textarea
     id: bug-expected
     attributes:
@@ -31,7 +28,6 @@ body:
       placeholder: I expected the app to do X
     validations:
       required: true
-
   - type: input
     id: version
     attributes:
@@ -40,7 +36,6 @@ body:
       placeholder: x.x.x
     validations:
       required: true
-
   - type: textarea
     id: stack-trace
     attributes:
@@ -53,7 +48,6 @@ body:
         ```
     validations:
       required: false
-
   - type: textarea
     id: bug-steps
     attributes:
@@ -66,4 +60,3 @@ body:
         4. See error
     validations:
       required: false
-
