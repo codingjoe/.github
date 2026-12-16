@@ -2,9 +2,9 @@
 
 ## Security contact information
 
-To report a security vulnerability, please use ether
+To report a security vulnerability, use one of these contacts:
 
-- an email to [security@codingjoe.dev](mailto:security@codingjoe.dev?subject=security+disclosure) (preferably encrypted),
+- Send an email to [security@codingjoe.dev](mailto:security@codingjoe.dev?subject=security+disclosure) (preferably encrypted).
   ```
   -----BEGIN PGP PUBLIC KEY BLOCK-----
 
@@ -24,43 +24,42 @@ To report a security vulnerability, please use ether
   =7iiC
   -----END PGP PUBLIC KEY BLOCK-----
   ```
-- [contact me via Signal](https://signal.me/#eu/Jjz57AkYRM1n1BRSH4jqMSIgSJS3Cy7kkINAXCbB2GX-EjfW_x9Iz4_bo4ivaxc5),
-- or use the [Tidelift security contact](https://tidelift.com/security).
+- Contact me via [Signal](https://signal.me/#eu/Jjz57AkYRM1n1BRSH4jqMSIgSJS3Cy7kkINAXCbB2GX-EjfW_x9Iz4_bo4ivaxc5).
 
 ## Disclosure
 
-Since open-source software is maintained by a community of volunteers, please allow up to 90 days for a response before making any public disclosure. After 90 days, if no response has been received, you may disclose the vulnerability publicly.
+A community of volunteers maintains this open-source software. Before you make a public disclosure, allow up to 90 days for a response. If you receive no response after 90 days, you can disclose the vulnerability publicly.
 
 ## Safe Harbor Commitment
 
-The maintainers and contributors will not pursue legal action against researchers who act in good faith and comply with this Policy. Unauthorized access to personal data, intellectual property theft, or malicious exploitation is strictly prohibited.
+The maintainers and contributors will not pursue legal action against researchers who act in good faith and obey this Policy. We prohibit unauthorized access to personal data, intellectual property theft, and malicious exploitation.
 
-This safe harbor does not cover unsupervised AI use. Automated AI scans, probes or exploitation attempts are prohibited.
+This safe harbor does not cover unsupervised AI use. We prohibit automated AI scans, probes, and exploitation attempts.
 
 ## Bug Bounty & Attribution
 
-At this time, we do not offer a bug bounty program. However, we appreciate and recognize the efforts of security researchers who responsibly disclose vulnerabilities to us.
+We do not offer a bug bounty program. We appreciate security researchers who responsibly disclose vulnerabilities to us.
 
-If you would like to be acknowledged for your contribution, please let us know when you report the vulnerability. We will include your name in our list of security researchers who have helped improve the security of our project, unless you prefer to remain anonymous.
+If you want us to acknowledge your contribution, tell us when you report the vulnerability. We will include your name in our list of security researchers unless you prefer to remain anonymous.
 
 ## Generative AI
 
-Do not use generative AI to write your report. We want your own analysis in your own words. You may use AI to validate a finding or to build a proof of concept. You must vet any AI assisted work yourself before you submit it.
+Do not use generative AI to write your report. We want your own analysis in your own words. You can use AI to examine a finding or build a proof of concept. You must examine all AI-assisted work yourself before you submit it.
 
-We do not credit vulnerabilities discovered with AI or automated tools. Credit is only given to human effort.
+We do not credit vulnerabilities that AI or automated tools find. We credit human effort.
 
 ## Security Updates
 
-We are committed to promptly addressing security vulnerabilities. Once a vulnerability is reported and verified, we will work to release a fix as quickly as possible. Security updates will be communicated through our usual channels, including release notes and announcements on our project page.
+We give security vulnerabilities priority. Once we confirm a vulnerability, we release a fix as soon as possible. We share security updates through our usual channels, including release notes and announcements on our project page.
 
 ## Supported Versions
 
-We support dependencies in their upstream mainline support windows. We do not support versions that receive only extended security support. This applies mostly to Python, Node, and Django.
+We support dependencies in their upstream mainline support windows. We do not support versions in the extended security support window. This applies mainly to Python, Node, and Django.
 
-We test new feature releases only on mainline versions. We backport security fixes to all release lines with dependencies in the extended security window. As a result, users on older release lines can still receive security fixes.
+We run tests of new feature releases on mainline versions. We backport security fixes to all release lines with dependencies in the extended security window. As a result, users on older release lines can still receive security fixes.
 
 We ship changes to supported dependency versions in a minor release. Patch releases keep the same dependency support range. They can contain bug fixes and security patches.
 
-If a dependency has no release or maintenance schedule, we support only the latest major release. When we deprecate a dependency version, we ship a minor release.
+If a dependency has no release or maintenance schedule, we support the latest major release. When we deprecate a dependency version, we ship a minor release.
 
 The package metadata always includes the dependency constraints, so package managers can resolve a compatible version.
